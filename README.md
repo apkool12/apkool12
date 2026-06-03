@@ -4,12 +4,23 @@
   Profile repository example: github.com/apkool12/apkool12
 -->
 
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111111,60:1C2013,100:97C42F&text=Woo%20Eun-sik&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Frontend%20Designer%20%26%20Developer&descAlignY=58&descSize=18"
-    alt="Woo Eun-sik banner"
-  />
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <h1>Woo Eun-sik</h1>
+      <h3>Frontend Designer & Developer</h3>
+      <p>
+        <strong>Interaction-first UI</strong>
+        &nbsp;·&nbsp;
+        <strong>Responsive Web</strong>
+        &nbsp;·&nbsp;
+        <strong>Motion Design</strong>
+        &nbsp;·&nbsp;
+        <strong>Frontend System</strong>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <h1 align="center">우은식</h1>
 
@@ -486,27 +497,60 @@
 
 <br />
 
-## GitHub Stats
+## GitHub Overview
 
-<p align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=apkool12&show_icons=true&hide_border=true&title_color=111111&text_color=333333&icon_color=97C42F&bg_color=FFFFFF"
-    alt="GitHub stats"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=apkool12&layout=compact&hide_border=true&title_color=111111&text_color=333333&bg_color=FFFFFF"
-    alt="Top languages"
-  />
-</p>
+<table>
+  <tr>
+    <th align="left">Repository Focus</th>
+    <th align="left">Main Stack</th>
+    <th align="left">What I keep improving</th>
+  </tr>
+  <tr>
+    <td><strong>Portfolio / UI</strong></td>
+    <td>Next.js, TypeScript, Emotion, GSAP</td>
+    <td>반응형 구조, 애니메이션, 블로그 읽기 경험, Contact API</td>
+  </tr>
+  <tr>
+    <td><strong>Realtime Web</strong></td>
+    <td>React, Socket.IO, Node.js, Phaser 3</td>
+    <td>실시간 동기화, 게임 상태 관리, 사용자 피드백</td>
+  </tr>
+  <tr>
+    <td><strong>Event Service</strong></td>
+    <td>Next.js, Prisma, Socket.IO, Emotion</td>
+    <td>운영 도구 UI, 행사 진행 흐름, 데이터 관리</td>
+  </tr>
+  <tr>
+    <td><strong>Hackathon</strong></td>
+    <td>React, JavaScript, CSS, REST API</td>
+    <td>짧은 기간 안의 구현 판단, API 연동, 팀 협업</td>
+  </tr>
+</table>
 
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com?user=apkool12&hide_border=true&ring=97C42F&fire=97C42F&currStreakLabel=111111"
-    alt="GitHub streak"
-  />
-</p>
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <strong>Primary</strong>
+      <br />
+      Frontend
+    </td>
+    <td align="center" width="25%">
+      <strong>Favorite</strong>
+      <br />
+      Interaction UI
+    </td>
+    <td align="center" width="25%">
+      <strong>Current</strong>
+      <br />
+      Portfolio Polish
+    </td>
+    <td align="center" width="25%">
+      <strong>Next</strong>
+      <br />
+      Better UX Writing
+    </td>
+  </tr>
+</table>
 
 <br />
 
@@ -537,9 +581,8 @@
   <a href="https://github.com/apkool12"><strong>GitHub</strong></a>
 </p>
 
+<hr />
+
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:97C42F,40:1C2013,100:111111"
-    alt="footer"
-  />
+  화면의 구조와 움직임을 함께 설계하는 프론트엔드 개발자가 되고 싶습니다.
 </p>
