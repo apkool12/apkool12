@@ -45,7 +45,7 @@
       <h3>Kracker</h3>
       <p><sub>Multiplayer Game · React · Phaser 3 · Socket.IO</sub></p>
       <p>크래프톤 정글에서 6일간 제작한 멀티플레이어 웹 슈팅 게임입니다. 실시간 전투, Socket.IO 동기화, 라운드별 증강 선택 시스템을 구현했습니다.</p>
-      <p><a href="https://github.com/jungle-kracker/kracker">GitHub (팀)</a> · <a href="https://github.com/jungle-kracker/kracker/pull/15">PR #15</a></p>
+      <p><a href="https://github.com/jungle-kracker/kracker">GitHub (팀)</a> · <a href="https://github.com/apkool12/kracker/pull/15">PR #15</a></p>
     </td>
   </tr>
   <tr>
