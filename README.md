@@ -45,7 +45,6 @@
       <h3>Kracker</h3>
       <p><sub>Multiplayer Game · React · Phaser 3 · Socket.IO</sub></p>
       <p>크래프톤 정글에서 6일간 제작한 멀티플레이어 웹 슈팅 게임입니다. 실시간 전투, Socket.IO 동기화, 라운드별 증강 선택 시스템을 구현했습니다.</p>
-      <p><strong>제가 맡은 부분</strong><br />렌더링 루프를 120fps에 맞춰 바꿨고(1080p, 조명 12개에서 프레임 p50 3.1ms·p99 4.6ms), 캐릭터의 총기·팔다리·보행 애니메이션도 새로 만들었습니다.</p>
       <p><a href="https://github.com/jungle-kracker/kracker">GitHub (팀)</a> · <a href="https://github.com/jungle-kracker/kracker/pull/15">PR #15</a></p>
     </td>
   </tr>
@@ -54,7 +53,7 @@
       <img src="./assets/bytegame.jpg" width="100%" alt="BYTE GAME" />
       <h3>BYTE GAME</h3>
       <p><sub>Event Web Service · Next.js · Socket.IO · Prisma</sub></p>
-      <p>컴퓨터공학과 MT 레크리에이션을 운영하려고 만든 웹사이트입니다. 실시간 연동과 데이터 관리로 행사 진행을 돕습니다.</p>
+      <p>컴퓨터공학과 학생회장 임기중 MT 레크리에이션을 진행하기위해 만든 웹사이트입니다. 실시간 연동과 데이터 관리로 행사 진행을 돕습니다.</p>
       <p><a href="https://github.com/apkool12/byte_game">GitHub</a></p>
     </td>
     <td width="50%" valign="top">
@@ -68,9 +67,9 @@
 </table>
 
 <details>
-<summary><strong>Hamsik's Journey에서 만든 것과 설계한 것</strong></summary>
+<summary><strong>개인 사이트</strong></summary>
 
-- **Built**: GSAP 기반 프로젝트 morph 전환, 속도 기반 커스텀 커서, 블로그 상세 Index 시스템, Mac 터미널 컨셉의 Contact UI, Naver SMTP 기반 실제 메일 전송 API
+- **Built**: GSAP 기반 프로젝트 morph 전환, 속도 기반 커스텀 커서, 블로그 상세 Index 시스템, Mac 터미널 컨셉의 Contact UI, Naver SMTP 기반 메일 전송 API
 - **Designed**: 검정·흰색·연두색 중심의 톤, 데스크톱 전시형과 모바일 읽기형 레이아웃 분리, 큰 타이포그래피 기반 위계, 모바일 본문 폭 제어
 
 </details>
